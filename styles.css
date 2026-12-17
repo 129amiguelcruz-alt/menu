@@ -1,0 +1,167 @@
+body {
+    margin:0;
+    background-color: #ff7676;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+}
+
+#header {
+  background-color: #ff7676;
+  text-align: center;
+  padding: 50px 20px;
+  color: yellow;
+  font-size: 50px;
+}
+
+.item {
+  color: black;
+  font-size: 25px;
+}
+
+ul {
+  font-size: 25px;
+}
+
+
+
+
+#footer {
+  background-color: #ff7676;
+  text-align: center;
+  padding: 40px 20px;
+  color: black;  
+}
+
+#footer p {
+  margin:6px 0;
+}
+
+.category {
+  padding: 50px 20px;
+  margin: 100px;
+  border-radius: 100px;
+}
+
+#starters {
+  background-color:#ffd65e ;
+}
+
+#starters h2,
+#starters :price {
+  color: black;
+}
+
+#Lunch {
+  background-color: #ffd65e;
+}
+
+#Lunch .price {
+  color: black;
+}
+
+#desserts {
+  background-color: #ffd65e;
+}
+
+#desserts h2, 
+#desserts .price {
+  color: black;
+  padding: 20px;
+}
+
+#drinks {
+  background-color: #ffd65e;
+  padding: 20px;
+  color: black;
+}
+
+#drinks h2,
+#drinks .price {
+  max-width: 100px;
+  color: black;
+}
+
+.category h2, 
+.category ul {
+  max-width: 100px;
+  margin-left: auto;
+  margin-right: auto;
+  color: black;
+  padding: 20px;
+}
+
+.category h2 {
+  max-width: 100px;
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-size: 40px;
+  color: black;
+}
+
+.category h2 img {
+  width: 80px;
+  vertical-align:middle;
+  margin-right:20px;
+  color: black;
+}
+
+.category ul {
+  list-style:disc;
+  padding: 40px;
+}
+
+.category li {
+  margin-bottom:22px;
+}
+
+.item {
+  display: flex;
+  align-items: baseline;
+}
+
+.dots {
+  flex:1;
+  border-bottom:2px dotted;
+  color: black;
+}
+
+.tagline {
+text-align: center;
+}
+
+body {
+  margin: 0;
+  background-color: #ff7676;
+}
+
+/* half-circle AI */
+
+.menu-header {
+  display: flex;
+  justify-content: center; 
+  width: 100vw;
+}
+
+.half-circle {
+  width: 1000px;
+  height: 500px;
+  background-color: rgb(255, 77, 77);
+  border-bottom-left-radius: 500px;
+  border-bottom-right-radius: 500px;
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.half-circle h1 {
+  color: yellow;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.half-circle p {
+  color: yellow;
+  font-size: 25px;
+}
